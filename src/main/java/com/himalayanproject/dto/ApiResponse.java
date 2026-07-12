@@ -9,7 +9,10 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class ApiResponse<T> {
 
-    private boolean success;
+    private Boolean success;
 
     private String message;
+
+    private T data;
+
 }
